@@ -6,7 +6,7 @@
 
 <div align="center">
   <h3>Vista de usuario</h3>
-  <img src="../Capturas Actividades/TP4 - B - Usuarios.jpg" alt="Vista de usuario" width="400">
+  <img src="../Capturas Actividades/TP4 - B - Usuario.jpg" alt="Vista de usuario" width="400">
 </div>
 
 <div align="center">
