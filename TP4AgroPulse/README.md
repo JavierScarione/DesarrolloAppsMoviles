@@ -80,21 +80,37 @@ Escanear el código QR desde Expo Go para abrir la aplicación en el dispositivo
 
 Al ejecutar la aplicación se puede comprobar el siguiente recorrido:
 
-1. **Inicio de sesión:** ingresar con un usuario registrado.
-2. **Mapa:** visualizar los lotes del establecimiento y sus estados de humedad.
-3. **Lotes:** consultar las mediciones y el estado individual de cada lote.
-4. **Detalle del lote:** revisar las lecturas, modificar los umbrales y consultar las válvulas.
-5. **Comando de riego:** seleccionar una acción, establecer su duración y confirmar el comando.
-6. **Historial:** comprobar que el comando se registre y que su estado se actualice.
-7. **Alertas:** consultar las situaciones que requieren atención.
-8. **Cuenta:** visualizar los datos del usuario y del establecimiento.
+1. **Inicio de sesión:** Dentro de la app, se loguea con cualquiera de los roles, optando por el productor usando los siguientes datos
+```bash
+Correo: productor@agropulse.test
+Clave: TPagropulse_
+```
+3. **Mapa:** visualizar los lotes del establecimiento y sus estados de humedad.
+4. **Lotes:** consultar las mediciones y el estado individual de cada lote.
+5. **Detalle del lote:** revisar las lecturas, modificar los umbrales y consultar las válvulas.
+6. **Comando de riego:** seleccionar una acción, establecer su duración y confirmar el comando.
+7. **Historial:** comprobar que el comando se registre y que su estado se actualice.
+8. **Alertas:** consultar las situaciones que requieren atención.
+9. **Cuenta:** visualizar los datos del usuario y del establecimiento.
 
 ## Capturas de pantalla
-
 En esta sección se incorporan capturas de las principales pantallas y funcionalidades de AgroPulse.
 
-<!-- Agregar aquí las capturas de pantalla -->
+<p align="center">
+  <img src="./Capturas Actividades/TP4 - A.png" width="22%" style="margin: 5px;" alt="TP4 - A">
+  <img src="./Capturas Actividades/TP4 - B.png" width="22%" style="margin: 5px;" alt="TP4 - B">
+  <img src="./Capturas Actividades/TP4 - C.png" width="22%" style="margin: 5px;" alt="TP4 - C">
+  <img src="./Capturas Actividades/TP4 - D.png" width="22%" style="margin: 5px;" alt="TP4 - D">
+  <br>
+  <img src="./Capturas Actividades/TP4 - E.png" width="22%" style="margin: 5px;" alt="TP4 - E">
+  <img src="./Capturas Actividades/TP4 - F.png" width="22%" style="margin: 5px;" alt="TP4 - F">
+  <img src="./Capturas Actividades/TP4 - G.png" width="22%" style="margin: 5px;" alt="TP4 - G">
+  <img src="./Capturas Actividades/TP4 - H.png" width="22%" style="margin: 5px;" alt="TP4 - H">
+  <br>
+  <img src="./Capturas Actividades/TP4 - I.png" width="22%" style="margin: 5px;" alt="TP4 - I">
+  <img src="./Capturas Actividades/TP4 - J.png" width="22%" style="margin: 5px;" alt="TP4 - J">
+</p>
 
-## Proyecto
 
-Trabajo práctico desarrollado con fines académicos para la materia Desarrollo de Aplicaciones Móviles.
+
+
