@@ -97,18 +97,18 @@ Clave: TPagropulse_
 En esta sección se incorporan capturas de las principales pantallas y funcionalidades de AgroPulse.
 
 <p align="center">
-  <img src="./Capturas Actividades/TP4 - A.png" width="22%" style="margin: 5px;" alt="TP4 - A">
-  <img src="./Capturas Actividades/TP4 - B.png" width="22%" style="margin: 5px;" alt="TP4 - B">
-  <img src="./Capturas Actividades/TP4 - C.png" width="22%" style="margin: 5px;" alt="TP4 - C">
-  <img src="./Capturas Actividades/TP4 - D.png" width="22%" style="margin: 5px;" alt="TP4 - D">
+  <img src="../Capturas Actividades/TP4 - A.jpg" width="22%" style="margin: 5px;" alt="TP4 - A">
+  <img src="../Capturas Actividades/TP4 - B.jpg" width="22%" style="margin: 5px;" alt="TP4 - B">
+  <img src="../Capturas Actividades/TP4 - C.jpg" width="22%" style="margin: 5px;" alt="TP4 - C">
+  <img src="../Capturas Actividades/TP4 - D.jpg" width="22%" style="margin: 5px;" alt="TP4 - D">
   <br>
-  <img src="./Capturas Actividades/TP4 - E.png" width="22%" style="margin: 5px;" alt="TP4 - E">
-  <img src="./Capturas Actividades/TP4 - F.png" width="22%" style="margin: 5px;" alt="TP4 - F">
-  <img src="./Capturas Actividades/TP4 - G.png" width="22%" style="margin: 5px;" alt="TP4 - G">
-  <img src="./Capturas Actividades/TP4 - H.png" width="22%" style="margin: 5px;" alt="TP4 - H">
+  <img src="../Capturas Actividades/TP4 - E.jpg" width="22%" style="margin: 5px;" alt="TP4 - E">
+  <img src="../Capturas Actividades/TP4 - F.jpg" width="22%" style="margin: 5px;" alt="TP4 - F">
+  <img src="../Capturas Actividades/TP4 - G.jpg" width="22%" style="margin: 5px;" alt="TP4 - G">
+  <img src="../Capturas Actividades/TP4 - H.jpg" width="22%" style="margin: 5px;" alt="TP4 - H">
   <br>
-  <img src="./Capturas Actividades/TP4 - I.png" width="22%" style="margin: 5px;" alt="TP4 - I">
-  <img src="./Capturas Actividades/TP4 - J.png" width="22%" style="margin: 5px;" alt="TP4 - J">
+  <img src="../Capturas Actividades/TP4 - I.jpg" width="22%" style="margin: 5px;" alt="TP4 - I">
+  <img src="../Capturas Actividades/TP4 - J.jpg" width="22%" style="margin: 5px;" alt="TP4 - J">
 </p>
 
 
